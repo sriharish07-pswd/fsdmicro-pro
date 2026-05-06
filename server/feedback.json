@@ -1,0 +1,55 @@
+[
+  {
+    "course": "cse",
+    "subject": "fsd",
+    "rating": "1",
+    "teaching": "Average",
+    "facility": "Excellent",
+    "comment": "",
+    "name": "Anonymous",
+    "roll": "Hidden"
+  },
+  {
+    "course": "cse",
+    "subject": "fsd",
+    "rating": "2",
+    "teaching": "Average",
+    "facility": "Good",
+    "comment": "",
+    "name": "Anonymous",
+    "roll": "Hidden"
+  },
+  {
+    "name": "Anonymous",
+    "roll": "Hidden",
+    "course": "cse",
+    "subject": "full stack",
+    "rating": "3",
+    "teaching": "Average",
+    "facility": "Excellent",
+    "comment": "",
+    "anonymous": true
+  },
+  {
+    "name": "sriharish ",
+    "roll": "24csr300",
+    "course": "cse",
+    "subject": "full stack",
+    "rating": "4",
+    "teaching": "Average",
+    "facility": "Good",
+    "comment": "",
+    "date": "2026-05-02T07:14:09.942Z"
+  },
+  {
+    "name": "Sriharish M",
+    "roll": "24cssr300",
+    "course": "CSE",
+    "subject": "full stack",
+    "rating": "3",
+    "teaching": "Good",
+    "facility": "Good",
+    "comment": "",
+    "date": "2026-05-02T09:36:35.446Z"
+  }
+]
